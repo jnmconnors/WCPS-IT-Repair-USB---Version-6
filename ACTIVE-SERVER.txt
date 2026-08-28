@@ -1,0 +1,4 @@
+﻿Build=v6
+URL=http://localhost:8765/
+PID=55632
+Started=2026-08-28T08:23:27.3262822-04:00

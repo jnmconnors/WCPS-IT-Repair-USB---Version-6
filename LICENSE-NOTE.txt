@@ -1,0 +1,5 @@
+WCPS IT Repair Station is a custom offline diagnostic interface.
+
+The included qrcode.min.js is QRCode.js by davidshimjs and is distributed under the MIT license.
+See the header of qrcode.min.js for the original copyright/license notice.
+WCPS branding assets were supplied by the user for this build.

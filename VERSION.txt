@@ -1,0 +1,4 @@
+WCPS IT Repair Station USB v6
+- Live CPU and memory moved to a dedicated /api/metrics endpoint.
+- Server automatically selects a free port (8765-8799) to prevent an older open repair-station server from serving stale API code.
+- Added /api/build backend verification and richer Windows CPU/RAM fallbacks.
